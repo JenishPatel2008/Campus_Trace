@@ -1,0 +1,5 @@
+.auth-switch{display:block;margin:15px auto 0;background:transparent;color:var(--primary);font-size:11px;font-weight:700}
+.form-error{background:#f9e5dd;color:#a75245;padding:9px;border-radius:8px;font-size:11px;margin-bottom:12px}
+.breakdown{font-size:11px;margin:10px 0 14px;color:var(--muted)}
+.breakdown summary{color:var(--primary);cursor:pointer;font-weight:700}
+.breakdown p{margin:7px 0}
